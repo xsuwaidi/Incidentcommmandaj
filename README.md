@@ -122,3 +122,14 @@ python3 -m http.server 8080
 - مواقع المراكز والطرق على خريطة الإرسال تقريبية للعرض فقط.
 - حجم الفيديو حتى 20 ميجابايت؛ تُصغَّر الصور تلقائيًا قبل الإرسال.
 - الواجهة عربية بالكامل وتدعم الوضع الداكن والفاتح.
+
+## Firebase Hosting
+
+The site can also be served from Firebase Hosting (same project as the app data):
+https://incidentcommand-9e11d.web.app
+
+Deploy (once logged in with `firebase login`):
+
+```
+firebase deploy --only hosting
+```
